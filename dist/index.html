@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista de Tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gestor de Tareas</h1>
+    </header>
+
+    <main>
+        <section class="todo-container">
+            <!-- Formulario para agregar tareas -->
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="¿Qué tienes pendiente?" required>
+                <button type="submit" id="add-btn">Agregar</button>
+            </form>
+
+            <!-- Filtros y Contador -->
+            <div class="controls">
+                <span id="task-count">Tareas pendientes: 0</span>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="pending">Pendientes</button>
+                    <button class="filter-btn" data-filter="completed">Completadas</button>
+                </div>
+            </div>
+
+            <!-- Lista de tareas -->
+            <ul id="todo-list">
+                <!-- Las tareas se cargarán aquí dinámicamente -->
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 - Proyecto Lista de Tareas</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
